@@ -1,3 +1,4 @@
+
 {
   "name": "fasonrat",
   "version": "4.1.2",
@@ -5,7 +6,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20.11"
+    "node": ">=24"
   },
   "scripts": {
     "postinstall": "cd backend && npm install && cd ../frontend && npm install",
